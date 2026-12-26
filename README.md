@@ -1,19 +1,28 @@
-[![1234y6 · Java Backend & AI Applications](./header.svg)](https://github.com/1234y6cgg)
+<p align="center">
+  <img src="./header.svg" width="100%" alt="1234y6 · Java Backend / AI Applications">
+</p>
 
-我用 Java 做后端，也在做两个和「反馈」有关的项目。一个帮开发者找出 RAG 改版后答错的问题，另一个让面试练习有机会重来一次。
+我写 Java 后端，也做 AI 应用。最近常想，**同一道题答了两遍，怎么知道哪次答得更好？**
 
-### [RagDiff](https://github.com/1234y6cgg/RagDiff)　·　RAG 回归评测
+<p align="center">
+  <a href="https://github.com/1234y6cgg/RagDiff"><img src="./RagDiff.svg" width="49%" alt="RagDiff · RAG 回归评测"></a>
+  <a href="https://github.com/1234y6cgg/facemock"><img src="./FaceMock.svg" width="49%" alt="FaceMock · Java 后端模拟面试"></a>
+</p>
 
-改完重排策略，整体召回率提高了，为什么还有问题答得更差？我把两版回答按题配对，沿着检索、重排和生成链路逐步对照。失败样本可以在看板里复核，回归规则也能在 CI 里执行。
+**[RagDiff](https://github.com/1234y6cgg/RagDiff)　给模型做回归测试**<br>
+把两套检索策略放在同一组问题上跑一遍。示例里，平均分涨了，仍有三道题答得更差。沿着 [Q02 的检索链路](https://github.com/1234y6cgg/RagDiff/blob/main/docs/insights.md) 往回找，能看到关键文档在哪一步掉出了前 3 名。
 
-[试用 v1.0.0](https://github.com/1234y6cgg/RagDiff/releases/tag/v1.0.0)　/　[系统架构](https://github.com/1234y6cgg/RagDiff/blob/main/docs/architecture.svg)　/　[任务恢复](https://github.com/1234y6cgg/RagDiff/blob/main/docs/queue.md)　/　[评测口径](https://github.com/1234y6cgg/RagDiff/blob/main/docs/metrics.md)
-
-### [FaceMock](https://github.com/1234y6cgg/facemock)　·　Java 后端面试训练
-
-从简历和项目经历出发做模拟面试。语音回答转成文字后，可以逐项看反馈、重答同一道题，再比较两次表达。薄弱点留到下一次练习。
+**[FaceMock](https://github.com/1234y6cgg/facemock)　给自己的面试回答做复盘**<br>
+从 180 道 Java 后端题里选一道，或让面试官围绕简历追问。对着[语音转写](https://github.com/1234y6cgg/facemock/blob/main/docs/speech.md)看遗漏的知识点，重答，再把两次回答并排看。
 
 ---
 
-**后端工程**　Java 17 · Spring Boot · MySQL · Redis · Docker
+<p align="center">
+  <code>Java 17</code>　<code>Spring Boot</code>　<code>MySQL</code>　<code>Redis</code>　<code>Docker</code>　<code>RAG</code>　<code>Agent</code>
+</p>
 
-**AI 应用**　RAG · 多模型评测 · Agent · 语音转写
+<p align="center">
+  <a href="https://github.com/1234y6cgg/RagDiff/releases/latest">下载 RagDiff</a>　·
+  <a href="https://github.com/1234y6cgg/RagDiff/blob/main/docs/demo.gif">看评测演示</a>　·
+  <a href="https://github.com/1234y6cgg/facemock#快速开始">运行 FaceMock</a>
+</p>
